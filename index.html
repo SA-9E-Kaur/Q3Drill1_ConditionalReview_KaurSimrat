@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grade Checker</title>
+
+    <!-- PyScript setup -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #d7c0ae, #b08968);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: #f5ebe0;
+            width: 360px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(80, 50, 30, 0.3);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            color: #5a3e2b;
+        }
+
+        p.subtitle {
+            color: #7a5c44;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #c9a78d;
+            font-size: 15px;
+            outline: none;
+            margin-bottom: 15px;
+            background: #fffaf5;
+        }
+
+        input:focus {
+            border-color: #8b5e3c;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #8b5e3c;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #6f4528;
+        }
+
+        .output {
+            margin-top: 20px;
+        }
+
+        #result {
+            font-size: 22px;
+            color: #5a3e2b;
+        }
+
+        #message {
+            font-size: 16px;
+            margin-top: 5px;
+            color: #7a5c44;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Grade Checker</h1>
+        <p class="subtitle">Enter your score to see your grade</p>
+
+        <input type="number" id="score" min="0" max="100" placeholder="Enter score (0–100)">
+
+        <button py-click="check_grade">Check Grade</button>
+
+        <div class="output">
+            <p id="result"></p>
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
+
+
+
+
